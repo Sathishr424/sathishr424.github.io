@@ -293,7 +293,7 @@ PROJECTS = [
     # ------------------------------------------------------------------ NOVA Market
     {
         "slug": "nova-market",
-        "title": "NOVA Market",
+        "title": "NOVA E-commerce",
         "tagline": "An e-commerce storefront with the whole shopping journey: search, variants, coupons and a five-step checkout, priced in integer cents.",
         "kind": "Personal project", "kind_key": "personal", "year": "2026",
         "cover": "nova-market/cover-upwork.png",
