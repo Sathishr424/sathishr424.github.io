@@ -179,9 +179,18 @@ def chips(skills):
 
 
 # ---------------------------------------------------------------- pages
+def card_size(i, n):
+    """Two wide cards first and last, thirds between. Leftover middle cards turn wide so no row has a gap."""
+    if i < 2 or i >= n - 2:
+        return "c-wide"
+    middle, position = n - 4, i - 2
+    extra = {0: 0, 1: 4, 2: 2}[middle % 3] if middle >= 3 else middle
+    return "c-wide" if position >= middle - extra else "c-third"
+
+
 def card(p, i):
     path, w, h = p["_cover"]
-    size = "c-wide" if i < 2 or i >= len(PROJECTS) - 2 else "c-third"
+    size = card_size(i, len(PROJECTS))
     return f"""<a class="card {size}" href="projects/{p['slug']}.html" data-skills="{esc('|'.join(p['skills']))}">
   <div class="card-img">{img_tag(path, w, h, p['title'] + ' cover', lazy=i >= 2)}</div>
   <div class="card-body">
