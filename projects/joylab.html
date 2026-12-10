@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joylab · Sathish Kumar</title>
+<meta name="description" content="A diagnostic lab&#x27;s whole day in one app: orders, outside labs, reports, bills, stock and profit, with signed A4 PDFs in English and Tamil.">
+<link rel="canonical" href="https://sathishr424.github.io/projects/joylab.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Joylab · Sathish Kumar">
+<meta property="og:description" content="A diagnostic lab&#x27;s whole day in one app: orders, outside labs, reports, bills, stock and profit, with signed A4 PDFs in English and Tamil.">
+<meta property="og:url" content="https://sathishr424.github.io/projects/joylab.html">
+<meta property="og:image" content="https://sathishr424.github.io/assets/img/joylab/cover-upwork.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0a0f1e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script defer src="../assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html" aria-label="Sathish Kumar, home"><span class="mark">SK</span>Sathish Kumar</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html#work">Work</a><a href="../index.html#leetcode">LeetCode</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="../Sathish-Kumar-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch theme"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+    <button class="kbtn" type="button" data-palette aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10.5 3.5a7 7 0 1 1 0 14 7 7 0 0 1 0-14z M15.5 15.5 21 21"/></svg><span>Jump to…</span><kbd>Ctrl K</kbd></button>
+  </div>
+</header>
+<main id="main" class="proj">
+<div class="wrap">
+  <a class="back" href="../index.html#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M19 12H5 M11 6l-6 6 6 6"/></svg>All projects</a>
+  <header class="proj-head">
+    <p class="kind kind-client">Client work · 2026</p>
+    <h1>Joylab</h1>
+    <p class="lede">A diagnostic lab&#x27;s whole day in one app: orders, outside labs, reports, bills, stock and profit, with signed A4 PDFs in English and Tamil.</p>
+    <div class="cta"><span class="link-note">Private repository. Walkthrough available on request.</span></div>
+  </header>
+  <figure class="proj-cover"><img src="../assets/img/joylab/cover-upwork.webp" width="1600" height="1200" alt="Joylab cover" decoding="async"></figure>
+  <div class="proj-grid">
+    <aside class="proj-side">
+      <dl class="facts"><div><dt>Client</dt><dd>Joy Clinical Laboratory, Chennai</dd></div><div><dt>Role</dt><dd>Sole developer</dd></div><div><dt>Built</dt><dd>Nov–Dec 2026</dd></div><div><dt>API</dt><dd>86 endpoints</dd></div><div><dt>Roles</dt><dd>Admin and staff</dd></div></dl>
+      <ul class="chips"><li data-skill="React 19">React 19</li><li data-skill="TypeScript">TypeScript</li><li data-skill="Express 5">Express 5</li><li data-skill="PostgreSQL">PostgreSQL</li><li data-skill="Prisma">Prisma</li><li data-skill="Puppeteer">Puppeteer</li><li data-skill="MuPDF">MuPDF</li><li data-skill="Docker">Docker</li></ul>
+    </aside>
+    <article class="prose"><h2>The problem</h2><p>Joy Clinical Laboratory, a diagnostic lab in Chennai, tracked its tests, outside labs, bills and money on paper and in separate places. It needed one system for the front desk and the owner.</p><h2>What I built</h2><ul><li><b>Price list and orders.</b> Pick a test and a lab, enter a mobile number and the saved patient fills in. Past orders from old records can be entered with their original dates.</li><li><b>An order's progress.</b> Each timing (fasting, PP, anytime…) is marked, then each sample sent, then the report received. Each step unlocks the next.</li><li><b>Reports.</b> For an outside lab, upload its PDF, shared across a patient's orders if it covers several. For the lab's own tests, staff fill in a report template the admin designed.</li><li><b>Completing and billing.</b> Choose GPay, cash or card, record the stock used, and print the bill and report.</li><li><b>Vendor orders.</b> Every order by lab with what's owed; group 2 to 50 orders to one lab and pay them together.</li><li><b>Insights.</b> Revenue, vendor cost, gross and net profit, expected income from pending orders, what's owed to each lab and payment methods, for any date range.</li><li><b>Admin areas.</b> Tests and report templates, vendor prices, inventory, expenses and incomes, staff accounts and the lab details printed on bills.</li></ul><div class="gallery cols-2"><figure><a href="../assets/img/joylab/d01-insights.webp" target="_blank" rel="noopener"><img src="../assets/img/joylab/d01-insights.webp" width="1600" height="1000" alt="Insights for any date range." decoding="async" loading="lazy"></a><figcaption>Insights for any date range.</figcaption></figure><figure><a href="../assets/img/joylab/d06-order-pending.webp" target="_blank" rel="noopener"><img src="../assets/img/joylab/d06-order-pending.webp" width="1600" height="1000" alt="An order&#x27;s progress, step by step." decoding="async" loading="lazy"></a><figcaption>An order&#x27;s progress, step by step.</figcaption></figure><figure><a href="../assets/img/joylab/d08-vendor-orders.webp" target="_blank" rel="noopener"><img src="../assets/img/joylab/d08-vendor-orders.webp" width="1600" height="1000" alt="Vendor orders and what&#x27;s owed." decoding="async" loading="lazy"></a><figcaption>Vendor orders and what&#x27;s owed.</figcaption></figure><figure><a href="../assets/img/joylab/d10-test-editor.webp" target="_blank" rel="noopener"><img src="../assets/img/joylab/d10-test-editor.webp" width="1600" height="1000" alt="The report-template builder." decoding="async" loading="lazy"></a><figcaption>The report-template builder.</figcaption></figure></div><figure class="fig"><img src="../assets/img/joylab/order-workflow.webp" width="1600" height="1200" alt="Every order follows one path, and the server refuses a step taken out of order." decoding="async" loading="lazy"><figcaption>Every order follows one path, and the server refuses a step taken out of order.</figcaption></figure><h2>Bills and reports</h2><ul><li>A4 PDFs rendered on the server with headless Chromium, in the lab's own letterhead, in English and Tamil.</li><li>When a bill or report runs onto several pages, it's printed again with the content stretched to fill them. A binary search finds the largest stretch that doesn't add a page, so the technician's signature always sits at the bottom of the last page.</li><li>Outside labs' PDFs get the lab's logo stamped on every page with MuPDF, placed correctly whatever the page's rotation or crop. The uploaded file is kept as sent.</li><li>The renderer runs with scripts off and every network request blocked.</li></ul><figure class="fig"><img src="../assets/img/joylab/bills-and-reports.webp" width="1600" height="1200" alt="Sample documents with demo data; the signature is blurred here." decoding="async" loading="lazy"><figcaption>Sample documents with demo data; the signature is blurred here.</figcaption></figure><h2>Under the hood</h2><ul><li><b>Row locks in a fixed order.</b> Billing, grouping, completing and paying lock the orders involved with <code>SELECT … FOR UPDATE</code>, sorted by ID, inside one transaction. No double billing, and no deadlocks.</li><li><b>Stock checked and taken in one update,</b> only if there's enough. If two orders reach for the last item together, one wins and the other rolls back with how many are left.</li><li><b>Insights in one SQL query</b> with <code>FILTER</code> clauses per lab. A vendor's cost is the price saved on the order, or its current price if none was saved yet.</li><li><b>Roles enforced on the server.</b> Staff see today's figures only; only the admin can manage tests, prices, money, stock and accounts, or back-date a step.</li><li><b>A report-template builder.</b> Headings, key–value rows and tables with number, text or choice cells, validated on the server (up to 60 blocks). Each order keeps the template it was added with.</li><li><b>Sessions:</b> JWT in an <code>httpOnly</code>, <code>secure</code> cookie, bcrypt passwords, an origin check on every request that changes data, and no sign-up page.</li><li><b>Layered API</b> of controllers, services and repositories with validated request DTOs and typed errors, deployed with Docker Compose: PostgreSQL, the API and Nginx serving the app.</li></ul><figure class="fig"><img src="../assets/img/joylab/mobile.webp" width="1600" height="1200" alt="On phones." decoding="async" loading="lazy"><figcaption>On phones.</figcaption></figure><p class="note">Screenshots use demo data from the app's demo seed.</p></article>
+  </div>
+  <nav class="pn" aria-label="More projects">
+    <a href="resume-builder.html"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M19 12H5 M11 6l-6 6 6 6"/></svg>Previous</span><b>Resume Builder</b></a>
+    <a class="pn-next" href="ecommerce-scraping.html"><span>Next<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14 M13 6l6 6-6 6"/></svg></span><b>E-commerce Scraping</b></a>
+  </nav>
+</div>
+</main>
+<div class="wrap">
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div>
+      <h2 id="contact-h">Open to full-stack and backend roles.</h2>
+      <p>I&#x27;m looking for a full-stack or backend role on a product team, working on real-time systems, data pipelines or AI-powered features. I also take freelance projects.</p>
+    </div>
+    <div class="cta">
+      <a class="btn btn-primary" href="mailto:rsathishikumar3@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3z M3.5 6l8.5 7 8.5-7"/></svg>rsathishikumar3@gmail.com</a>
+      <a class="btn" href="https://linkedin.com/in/sat-this-h" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05a3.75 3.75 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
+      <a class="btn" href="https://www.upwork.com/freelancers/~01b87d2baf21208fc5" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 8h18v12H3z M8.5 8V5.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5V8 M3 13h18"/></svg>Upwork</a>
+      <a class="btn" href="https://github.com/Sathishr424" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+      <a class="btn" href="../Sathish-Kumar-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 2.5h8l4 4v15H6z M14 2.5v4h4 M9 12h6 M9 16h6"/></svg>Resume (PDF)</a>
+    </div>
+  </section>
+</div>
+<footer class="foot"><div class="wrap">© 2026 Sathish Kumar. Client projects are shown with client details removed.<span class="foot-k"> Press <kbd>Ctrl K</kbd> to jump anywhere.</span></div></footer>
+<div class="pal" id="pal" role="dialog" aria-modal="true" aria-label="Jump to" hidden>
+  <div class="pal-box">
+    <input id="pal-in" type="text" placeholder="Search projects, sections and links" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="pal-list">
+    <ul id="pal-list" role="listbox" aria-label="Results"></ul>
+    <p class="pal-hint"><kbd>↑</kbd><kbd>↓</kbd> to move <kbd>Enter</kbd> to open <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+<script id="nav-data" type="application/json">[{"t": "Work", "k": "Section", "u": "../index.html#work"}, {"t": "Competitive programming (LeetCode Guardian)", "k": "Section", "u": "../index.html#leetcode"}, {"t": "Experience", "k": "Section", "u": "../index.html#experience"}, {"t": "Skills", "k": "Section", "u": "../index.html#skills"}, {"t": "Contact", "k": "Section", "u": "#contact"}, {"t": "Mock AI", "k": "Personal project", "u": "../projects/mock-ai.html"}, {"t": "SatChat", "k": "Personal project", "u": "../projects/satchat.html"}, {"t": "Text Editor Engine", "k": "Personal project", "u": "../projects/text-editor-engine.html"}, {"t": "NOVA E-commerce", "k": "Personal project", "u": "../projects/nova-market.html"}, {"t": "Resume Builder", "k": "Personal project", "u": "../projects/resume-builder.html"}, {"t": "Joylab", "k": "Client work", "u": "../projects/joylab.html"}, {"t": "E-commerce Scraping", "k": "Client work", "u": "../projects/ecommerce-scraping.html"}, {"t": "E-commerce Price Tracker", "k": "Client work \u00b7 NDA", "u": "../projects/price-tracker.html"}, {"t": "Custom Order Builder", "k": "Client work \u00b7 NDA", "u": "../projects/custom-order-builder.html"}, {"t": "Resume (PDF)", "k": "Link", "u": "../Sathish-Kumar-Resume.pdf", "x": 1}, {"t": "GitHub", "k": "Link", "u": "https://github.com/Sathishr424", "x": 1}, {"t": "LinkedIn", "k": "Link", "u": "https://linkedin.com/in/sat-this-h", "x": 1}, {"t": "Upwork profile", "k": "Link", "u": "https://www.upwork.com/freelancers/~01b87d2baf21208fc5", "x": 1}, {"t": "LeetCode profile", "k": "Link", "u": "https://leetcode.com/u/sat_this_h/", "x": 1}, {"t": "Email me", "k": "Link", "u": "mailto:rsathishikumar3@gmail.com"}, {"t": "Switch light / dark theme", "k": "Action", "a": "theme"}]</script>
+</body>
+</html>
